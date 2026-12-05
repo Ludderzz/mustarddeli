@@ -1,4 +1,5 @@
 ﻿import React, { useState, useEffect } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import { AnnouncementBar } from './components/DealsBar';
 import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
@@ -144,6 +145,7 @@ function App() {
           </div>
         </div>
       </footer>
+      <Analytics />
     </div>
   );
 }
